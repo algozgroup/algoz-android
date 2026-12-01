@@ -16,9 +16,9 @@
 
 | | |
 |---|---|
-| **Version** | 1.5.4 (build 32) |
-| **Released** | 30-NOV-2026 |
-| **Size** | 10.6 MB |
+| **Version** | 1.5.5 (build 33) |
+| **Released** | 01-DEC-2026 |
+| **Size** | 10.7 MB |
 | **Requires** | Android 7.0 or later |
 
 ### Prefer an app store?
